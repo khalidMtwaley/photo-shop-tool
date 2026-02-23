@@ -1,0 +1,12 @@
+@import './tokens.css';
+
+.s8-slider { font-size: 12px; }
+.s8-slider-header { display:flex; justify-content:space-between; margin-bottom:6px; }
+.s8-slider-track { height: 6px; background: #202225; border-radius: 6px; position: relative; }
+.s8-slider-fill { position: absolute; left:0; top:0; bottom:0; background: var(--s8-accent); border-radius:6px; width:0%; }
+.s8-slider-thumb { position: absolute; top: 50%; transform: translate(-50%, -50%); width:14px; height:14px; background:#fff; border-radius:50%; border:none; cursor:pointer; }
+.s8-slider-value { color: var(--s8-text-muted); }
+
+.s8-angleknob { display:inline-block; }
+.s8-angleknob-circle { fill: transparent; stroke: var(--s8-border-divider); stroke-width: 1.5; }
+.s8-angleknob-handle { fill: var(--s8-accent); stroke: #0b1220; stroke-width:1; }

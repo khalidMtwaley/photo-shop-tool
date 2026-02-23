@@ -1,0 +1,72 @@
+@import './tokens.css';
+
+.s8-panel-shell {
+  background: var(--s8-bg-panel);
+  color: var(--s8-text-primary);
+  border: 1px solid var(--s8-border-divider);
+  border-radius: var(--s8-radius);
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.s8-panel-header {
+  background: var(--s8-bg-header);
+  padding: var(--s8-spacing-s);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.s8-panel-title {
+  font-size: 13px;
+  margin: 0;
+}
+
+.s8-panel-content {
+  padding: var(--s8-spacing-m);
+  overflow: auto;
+  flex: 1 1 auto;
+}
+
+.s8-panel-footer {
+  height: var(--s8-footer-height);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,0.02);
+  display: flex;
+  align-items: center;
+  padding: 6px;
+  flex-shrink: 0;
+}
+
+.s8-footer-action {
+  margin: 0 auto;
+  padding: 8px 12px;
+  background: var(--s8-accent);
+  color: #0b1220;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.s8-accordion { border-top: 1px solid var(--s8-border-divider); }
+.s8-accordion-header {
+  width: 100%;
+  background: transparent;
+  border: none;
+  color: var(--s8-text-primary);
+  padding: 10px 0;
+  text-align: left;
+  cursor: pointer;
+}
+.s8-accordion-body {
+  overflow: hidden;
+  height: 0px;
+  transition: height 220ms ease;
+}
+.s8-accordion-content { padding: 8px 0 12px 0; color: var(--s8-text-muted); }
+
+.s8-footer-action--component { width: 100%; }
+.s8-footer-action.is-loading { opacity: 0.7; }
+.s8-footer-action.is-disabled { opacity: 0.45; cursor: default; }

@@ -1,0 +1,19 @@
+:root {
+  /* Colors */
+  --s8-bg-panel: #111217;
+  --s8-bg-header: #0f1013;
+  --s8-border-divider: #2b2c31;
+  --s8-text-primary: #e6e7e8;
+  --s8-text-muted: #9aa0a6;
+  --s8-accent: #7aa2ff;
+
+  /* Spacing */
+  --s8-spacing-xs: 6px;
+  --s8-spacing-s: 8px;
+  --s8-spacing-m: 12px;
+  --s8-spacing-l: 16px;
+
+  /* Sizes */
+  --s8-footer-height: 48px;
+  --s8-radius: 6px;
+}

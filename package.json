@@ -1,0 +1,19 @@
+{
+  "name": "shadow8af",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "build": "tsc",
+    "clean": "node -e \"require('fs').rmSync('dist', { recursive: true, force: true })\"",
+    "watch": "tsc -w",
+    "test": "tsc --noEmit",
+    "pack": "node scripts/pack.js"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+  "dependencies": {
+    "uuid": "^9.0.0",
+    "archiver": "^5.3.1"
+  }
+}

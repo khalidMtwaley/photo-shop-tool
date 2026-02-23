@@ -1,0 +1,21 @@
+{
+  "manifestVersion": 5,
+  "id": "com.shadow8af.plugin",
+  "name": "shadow8af",
+  "version": "0.1.0",
+  "main": "dist/index.js",
+  "host": {
+    "app": "PHXS",
+    "minVersion": "24.4"
+  },
+  "entrypoints": {
+    "panels": [
+      { "id": "dropshadow", "label": "Dropshadow" },
+      { "id": "flat-shadow", "label": "Flat Shadow" },
+      { "id": "perspective-shadow", "label": "Perspective Shadow" },
+      { "id": "card-shadow", "label": "Card Shadow" },
+      { "id": "selective-blur", "label": "Selective Blur" },
+      { "id": "smart-filter-blur", "label": "Smart Filter Blur" }
+    ]
+  }
+}
